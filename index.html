@@ -1,0 +1,74 @@
+<!DOCTYPE html><html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
+
+body{
+  background:#0f172a;
+  color:white;
+  font-family:Arial, sans-serif;
+  margin:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.card{
+  background:#1e293b;
+  border-radius:23px;
+  padding:25px;
+  width:90%;
+  max-width:350px;
+  text-align:center;
+  box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+.box{
+  width:100%;
+  background:#020617;
+  color:white;
+  border:none;
+  border-radius:15px;
+  padding:12px;
+  font-size:16px;
+}
+
+.btn{
+  width:100%;
+  background:#38bdf8;
+  color:white;
+  border:none;
+  border-radius:23px;
+  padding:12px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:skyblue;
+}
+
+</style><title>Login</title>
+</head><body><div class="card">
+  <h2>Login / Sign Up</h2>
+  <br>  <input id="username" type="text" class="box" placeholder="Username">
+  <br><br>  <input id="password" type="password" class="box" placeholder="Password">
+  <br><br><button class="btn" onclick="login()">Login / Sign Up</button>
+
+</div><script>
+function login(){
+
+let user = document.getElementById("username").value;
+let pass = document.getElementById("password").value;
+
+if(user === "" || pass === ""){
+alert("Please enter username and password!");
+return;
+}
+
+window.location.href = "dashboard.html";
+
+}
+</script></body>
+</html>

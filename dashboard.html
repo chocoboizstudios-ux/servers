@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<style>
+
+body{
+  background:#0f172a;
+  color:white;
+  font-family:Arial, sans-serif;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.navbar{
+  background:#020617;
+  border-radius:18px;
+  padding:15px;
+  width:90%;
+  max-width:400px;
+  text-align:center;
+  margin-top:15px;
+  font-weight:bold;
+}
+
+.card{
+  background:#1e293b;
+  border-radius:23px;
+  padding:20px;
+  width:90%;
+  max-width:400px;
+  text-align:center;
+  box-shadow:0 0 15px rgba(0,0,0,0.4);
+  margin-top:20px;
+}
+
+img{
+  width:60%;
+  max-width:120px;
+  height:auto;
+}
+
+.btn{
+  background:#38bdf8;
+  color:white;
+  border:none;
+  border-radius:23px;
+  padding:14px 40px;
+  font-weight:bold;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:skyblue;
+}
+  @keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float-img{
+  animation: float 3s ease-in-out infinite;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+BEST MINECRAFT SERVERS OF 2026!!!
+</div>
+
+<div class="card">
+<h2>1. NetherGames</h2>
+
+<img src="nethergames.png" class="float-img">
+  <h2>
+<p>
+IP: play.nethergames.org<br><br>
+Port: 19132 (Default)</h2>
+</p>
+
+<button onclick="view()" class="btn">View More</button>
+
+</div>
+
+<div class="card" class="float-img">
+
+<h2>2. ZeqaNetwork</h2>
+
+<img src="zeqa.png" class="float-img">
+  <h2>
+<p>
+IP: zeqa.net<br><br>
+Port: 19132 (Default)
+</p>
+  </h2>
+
+<button onclick="view1()" class="btn">View More</button>
+
+</div>
+
+</body>
+</html>
